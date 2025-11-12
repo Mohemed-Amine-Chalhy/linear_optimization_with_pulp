@@ -26,7 +26,7 @@ This project uses PuLP to solve a production planning problem for raspberry and 
 
 ```
 .
-├── optimization.py          # Main optimization script
+├── projet de l optimisation.ipynb   # Main optimization script
 ├── Charges_var.csv          # Variable costs per scenario
 ├── Prices.csv               # Weekly market prices (90 weeks)
 ├── Production.csv           # Production scenarios and yields
